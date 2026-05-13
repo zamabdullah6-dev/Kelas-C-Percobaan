@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pusat Pembelajaran Detektif Tajwid</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* =============================== */
+/* LAYOUT LMS */
+/* =============================== */
+
+.belajar-layout{
+display:grid;
+grid-template-columns:280px 1fr;
+gap:30px;
+align-items:start;
+}
+
+/* =============================== */
+/* SIDEBAR */
+/* =============================== */
+
+.sidebar{
+background:var(--bg-card);
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.05);
+position:sticky;
+top:100px;
+}
+
+.sidebar h3{
+margin-bottom:15px;
+font-size:20px;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar li{
+margin-bottom:10px;
+}
+
+.sidebar a{
+text-decoration:none;
+color:var(--text-main);
+font-size:15px;
+transition:0.3s;
+}
+
+.sidebar a:hover{
+color:var(--secondary);
+padding-left:5px;
+}
+
+/* =============================== */
+/* KONTEN */
+/* =============================== */
+
+.content{
+background:var(--bg-card);
+padding:35px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.content h1{
+margin-bottom:20px;
+}
+
+.content h2{
+margin-top:50px;
+margin-bottom:15px;
+color:var(--primary);
+}
+
+.content h3{
+margin-top:25px;
+margin-bottom:10px;
+}
+
+.content p{
+margin-bottom:14px;
+}
+
+.content ul{
+margin-left:20px;
+margin-bottom:20px;
+}
+
+.content li{
+margin-bottom:8px;
+}
+
+.materi-img{
+width:100%;
+max-width:600px;
+border-radius:12px;
+margin:20px 0;
+object-fit:cover;
+}
+
+/* =============================== */
+/* VIDEO */
+/* =============================== */
+
+.video-box{
+margin:25px 0;
+}
+
+.video-box iframe{
+width:100%;
+height:400px;
+border:none;
+border-radius:12px;
+}
+
+/* =============================== */
+/* GAME */
+/* =============================== */
+
+.game-section{
+margin-top:30px;
+padding:25px;
+background:#f4f7fb;
+border-radius:12px;
+border:2px dashed var(--secondary);
+}
+
+.game-section h3{
+margin-bottom:15px;
+}
+
+.game-box iframe{
+width:100%;
+height:700px;
+border:none;
+border-radius:12px;
+background:white;
+}
+
+/* =============================== */
+/* RESPONSIVE */
+/* =============================== */
+
+@media(max-width:768px){
+
+.belajar-layout{
+grid-template-columns:1fr;
+}
+
+.sidebar{
+position:relative;
+top:0;
+}
+
+.video-box iframe{
+height:250px;
+}
+
+.game-box iframe{
+height:500px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- =============================== -->
+<!-- NAVBAR -->
+<!-- =============================== -->
+
+<header class="navbar">
+
+<div class="nav-container">
+
+<div class="logo">
+Detektif Tajwid
+</div>
+
+<a href="index.html" class="btn-primary">
+Kembali ke Beranda
+</a>
+
+</div>
+
+</header>
+
+
+<div class="container belajar-layout">
+
+<!-- =============================== -->
+<!-- SIDEBAR -->
+<!-- =============================== -->
+
+<aside class="sidebar">
+
+<h3>Daftar Materi</h3>
+
+<ul>
+
+<li>
+<strong>Bab 1</strong>
+<ul>
+<li><a href="#bab1-1">1.1 Pengertian Tajwid</a></li>
+<li><a href="#bab1-2">1.2 Tujuan Tajwid</a></li>
+</ul>
+</li>
+
+<li>
+<strong>Bab 2</strong>
+<ul>
+<li><a href="#bab2-1">2.1 Makharijul Huruf</a></li>
+<li><a href="#bab2-2">2.2 Sifat Huruf</a></li>
+</ul>
+</li>
+
+<li>
+<strong>Bab 3</strong>
+<ul>
+<li><a href="#bab3-1">3.1 Nun Sukun & Tanwin</a></li>
+<li><a href="#bab3-2">3.2 Mim Mati, Mad, Qalqalah</a></li>
+</ul>
+</li>
+
+</ul>
+
+</aside>
+
+
+<!-- =============================== -->
+<!-- KONTEN -->
+<!-- =============================== -->
+
+<main class="content">
+
+<h1>Pusat Pembelajaran Detektif Tajwid</h1>
+
+<p>
+Halaman ini berisi materi pembelajaran ilmu tajwid yang disusun secara sistematis,
+interaktif, dan mudah dipahami.
+</p>
+
+<img
+class="materi-img"
+src="https://i.ibb.co.com/tTFQFKSk/Poster-Makharijul-Huruf.png"
+alt="Belajar Huruf Hijaiyah"
+>
+
+
+<!-- ================================================= -->
+<!-- BAB 1 -->
+<!-- ================================================= -->
+
+<h2 id="bab1-1">Bab 1.1 Pengertian dan Hukum Mempelajari Tajwid</h2>
+
+<h3>Pengertian Tajwid</h3>
+
+<p>
+Kata tajwid berasal dari bahasa Arab جوّد – يجوّد – تجويدًا yang berarti memperbagus atau memperindah.
+</p>
+
+<p>
+Menurut istilah, tajwid adalah ilmu yang mempelajari cara membaca Al-Qur’an dengan benar sesuai dengan kaidah makhraj, sifat huruf, panjang pendek bacaan, dengung, dan aturan lainnya.
+</p>
+
+<p>
+Dengan mempelajari tajwid, seseorang dapat membaca Al-Qur'an dengan baik, benar, dan sesuai dengan cara yang diajarkan oleh Nabi Muhammad ﷺ.
+</p>
+
+<h3>Hukum Mempelajari Tajwid</h3>
+
+<ul>
+
+<li>
+<strong>Fardhu Kifayah</strong> → mempelajari teori ilmu tajwid
+</li>
+
+<li>
+<strong>Fardhu ‘Ain</strong> → membaca Al-Qur’an sesuai tajwid
+</li>
+
+</ul>
+
+<div class="video-box">
+
+<iframe
+src="https://www.youtube.com/embed/ygeQ_3OO3oc"
+allowfullscreen>
+</iframe>
+
+</div>
+
+
+<h2 id="bab1-2">Bab 1.2 Tujuan Tajwid dalam Membaca Al-Qur’an</h2>
+
+<ul>
+
+<li>Agar bacaan Al-Qur’an benar sesuai kaidah</li>
+
+<li>Menjaga keaslian dan kemurnian bacaan Al-Qur’an</li>
+
+<li>Menghindari kesalahan membaca</li>
+
+<li>Membaca Al-Qur’an lebih tartil dan indah</li>
+
+<li>Memudahkan memahami makna ayat</li>
+
+</ul>
+
+<div class="video-box">
+
+<iframe
+src="https://www.youtube.com/embed/lIOdMqiObWc"
+allowfullscreen>
+</iframe>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- BAB 2 -->
+<!-- ================================================= -->
+
+<h2 id="bab2-1">Bab 2.1 Tempat Keluarnya Huruf Hijaiyah</h2>
+
+<p>
+Makharijul huruf adalah tempat keluarnya huruf hijaiyah ketika diucapkan.
+</p>
+
+<h3>5 Tempat Utama Makharijul Huruf</h3>
+
+<ul>
+
+<li><strong>Al-Jauf</strong> → rongga mulut</li>
+
+<li><strong>Al-Halq</strong> → tenggorokan</li>
+
+<li><strong>Al-Lisan</strong> → lidah</li>
+
+<li><strong>Asy-Syafatain</strong> → dua bibir</li>
+
+<li><strong>Al-Khaisyum</strong> → rongga hidung</li>
+
+</ul>
+
+<div class="video-box">
+
+<iframe
+src="https://www.youtube.com/embed/gIRdPL7sDpY"
+allowfullscreen>
+</iframe>
+
+</div>
+
+
+<h2 id="bab2-2">Bab 2.2 Sifat-Sifat Huruf</h2>
+
+<p>
+Sifat huruf adalah karakter ketika huruf hijaiyah diucapkan.
+</p>
+
+<h3>Macam-Macam Sifat Huruf</h3>
+
+<ul>
+
+<li>Hams</li>
+
+<li>Jahr</li>
+
+<li>Syiddah</li>
+
+<li>Rakhawah</li>
+
+<li>Isti'la</li>
+
+<li>Istifal</li>
+
+</ul>
+
+<div class="video-box">
+
+<iframe
+src="https://www.youtube.com/embed/NZ5wYqI4JAM"
+allowfullscreen>
+</iframe>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- BAB 3 -->
+<!-- ================================================= -->
+
+<h2 id="bab3-1">Bab 3.1 Hukum Nun Mati dan Tanwin</h2>
+
+<p>
+Nun mati dan tanwin memiliki 4 hukum bacaan utama dalam ilmu tajwid.
+</p>
+
+<h3>Macam-Macam Hukum Nun Mati dan Tanwin</h3>
+
+<ul>
+
+<li><strong>Izhar</strong> → dibaca jelas</li>
+
+<li><strong>Idgham</strong> → dibaca melebur</li>
+
+<li><strong>Iqlab</strong> → berubah menjadi mim</li>
+
+<li><strong>Ikhfa</strong> → dibaca samar</li>
+
+</ul>
+
+<div class="video-box">
+
+<iframe
+src="https://www.youtube.com/embed/Ckg_YRj3xdw"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<!-- =============================== -->
+<!-- GAME NUN SUKUN -->
+<!-- =============================== -->
+
+<div class="game-section">
+
+<h3>🎮 Game Interaktif Nun Sukun dan Tanwin</h3>
+
+<p>
+Mainkan kuis interaktif berikut untuk menguji pemahamanmu tentang hukum nun sukun dan tanwin.
+</p>
+
+<div class="game-box">
+
+<iframe
+src="https://es.educaplay.com/juego/25326746-hukum_nun_sukun_tanwin.html"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</div>
+
+<p>
+Game interaktif ini membantu siswa memahami hukum nun sukun dan tanwin melalui kuis edukatif yang menyenangkan. :contentReference[oaicite:1]{index=1}
+</p>
+
+
+<h2 id="bab3-2">Bab 3.2 Mim Mati, Mad, dan Qalqalah</h2>
+
+<h3>Hukum Mim Mati</h3>
+
+<ul>
+
+<li>Ikhfa Syafawi</li>
+
+<li>Idgham Mimi</li>
+
+<li>Izhar Syafawi</li>
+
+</ul>
+
+<h3>Hukum Mad</h3>
+
+<p>
+Mad adalah memanjangkan bacaan huruf tertentu dalam membaca Al-Qur’an.
+</p>
+
+<h3>Hukum Qalqalah</h3>
+
+<p>
+Qalqalah adalah bunyi pantulan pada huruf:
+<strong>ق ط ب ج د</strong>
+</p>
+
+<div class="video-box">
+
+<iframe
+src="https://www.youtube.com/embed/Lma94ZQRzVs"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<div class="video-box">
+
+<iframe
+src="https://www.youtube.com/embed/2kg3i_wtTb8"
+allowfullscreen>
+</iframe>
+
+</div>
+
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
